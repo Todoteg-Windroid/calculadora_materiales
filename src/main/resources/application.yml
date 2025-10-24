@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: calculadora_materiales
+  
+  datasource:
+    url: jdbc:postgresql://localhost:5432/construction_db
+    username: postgres
+    password: admin
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+  
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+server:
+  port: 8082
